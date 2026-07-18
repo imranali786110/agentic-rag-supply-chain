@@ -1,0 +1,13 @@
+# Core (needed for demo_cli.py, tests, and the RAG engine)
+numpy>=1.26
+scikit-learn>=1.3
+
+# API layer (needed only if running src/api.py)
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+
+# Optional — for wiring up real providers (uncomment as needed)
+# azure-ai-inference
+# openai
+# boto3

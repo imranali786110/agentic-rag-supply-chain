@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+audit_log.jsonl
+test_audit_log.jsonl
+.DS_Store
+*.egg-info/
